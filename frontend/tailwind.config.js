@@ -1,0 +1,105 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: {
+        navy: {
+          DEFAULT: '#0B2545',
+          50: '#E8EDF4',
+          100: '#C5D0E2',
+          200: '#8DA1C4',
+          300: '#5572A7',
+          400: '#2D4A7A',
+          500: '#0B2545',
+          600: '#091E38',
+          700: '#07172B',
+          800: '#05101E',
+          900: '#030911',
+        },
+        aqua: {
+          DEFAULT: '#13A8E0',
+          50: '#E6F6FC',
+          100: '#B3E4F7',
+          200: '#80D2F1',
+          300: '#4DC0EC',
+          400: '#26B4E6',
+          500: '#13A8E0',
+          600: '#0F87B3',
+          700: '#0B6586',
+          800: '#074459',
+          900: '#03222D',
+        },
+        steel: {
+          DEFAULT: '#8D99AE',
+          50: '#F2F3F5',
+          100: '#DFE2E8',
+          200: '#C5CAD4',
+          300: '#ABB2C1',
+          400: '#8D99AE',
+          500: '#6F7D96',
+          600: '#586478',
+          700: '#414B59',
+          800: '#2B323B',
+          900: '#15191E',
+        },
+        copper: {
+          DEFAULT: '#C77D3A',
+          50: '#FAF0E4',
+          100: '#F0D6B5',
+          200: '#E6BD86',
+          300: '#DBA357',
+          400: '#D18A28',
+          500: '#C77D3A',
+          600: '#A0642E',
+          700: '#784B23',
+          800: '#503217',
+          900: '#28190C',
+        },
+      },
+      fontFamily: {
+        heading: ['Sora', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+      },
+      animation: {
+        'water-flow': 'waterFlow 2s ease-in-out infinite',
+        'ripple': 'ripple 3s ease-in-out infinite',
+        'float': 'float 6s ease-in-out infinite',
+        'bubble': 'bubble 4s ease-in-out infinite',
+        'fade-in': 'fadeIn 0.6s ease-out forwards',
+        'slide-up': 'slideUp 0.6s ease-out forwards',
+        'counter': 'counter 2s ease-out forwards',
+      },
+      keyframes: {
+        waterFlow: {
+          '0%, 100%': { transform: 'translateX(-100%)' },
+          '50%': { transform: 'translateX(0%)' },
+        },
+        ripple: {
+          '0%': { transform: 'scale(1)', opacity: '0.4' },
+          '50%': { transform: 'scale(1.5)', opacity: '0.1' },
+          '100%': { transform: 'scale(1)', opacity: '0.4' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+        bubble: {
+          '0%': { transform: 'translateY(100%) scale(0)', opacity: '0' },
+          '50%': { transform: 'translateY(50%) scale(1)', opacity: '0.6' },
+          '100%': { transform: 'translateY(0%) scale(0.5)', opacity: '0' },
+        },
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideUp: {
+          '0%': { opacity: '0', transform: 'translateY(30px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
+
