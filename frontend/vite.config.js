@@ -4,6 +4,7 @@ import path from 'path';
 
 export default defineConfig({
   plugins: [react()],
+  base: '/J.D.Grace/',
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
